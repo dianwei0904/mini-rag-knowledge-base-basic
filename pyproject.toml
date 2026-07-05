@@ -1,0 +1,20 @@
+[project]
+name = "mini-rag-knowledge-base-basic"
+version = "0.1.0"
+description = "A basic FastAPI Mini RAG project with document loading, chunking, keyword retrieval, context assembly, and pytest coverage."
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "httpx"
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
